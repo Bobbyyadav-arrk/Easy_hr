@@ -1,0 +1,20 @@
+{
+  "name": "script_easy_hr",
+  "version": "1.0.0",
+  "description": "Automation for EasyHR timesheet",
+  "main": "easy_hr.js",
+  "scripts": {
+    "start": "node easy_hr.js",
+    "fill": "node fill_timesheet_v2.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "mcp-chrome": "^1.0.0",
+    "playwright": "^1.59.1",
+    "xlsx": "^0.18.5"
+  }
+}
